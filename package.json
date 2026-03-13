@@ -30,7 +30,7 @@
     "react-router-dom": "^6.18.0",
     "react-scroll": "^1.9.0",
     "styled-components": "^6.1.0",
-    "swiper": "^11.0.4",
+    "swiper": "^12.1.2",
     "vite-plugin-require": "^1.1.11"
   },
   "devDependencies": {
